@@ -14,4 +14,4 @@ sudo apt upgrade -y
 
 sudo apt install -y unrar flameshot vlc curl wget build-essential git valgrind \
     uuid-dev iasl nasm vim-gtk3 nmap tcpdump net-tools gdb strace ltrace unzip \
-    p7zip-full gnupg qemu-system pavucontrol alsa-utils gnu-efi ovmf qbittorrent keepassxc 
+    p7zip-full gnupg qemu-system pavucontrol alsa-utils gnu-efi ovmf qbittorrent keepassxc cherrytree
